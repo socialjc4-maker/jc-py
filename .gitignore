@@ -51,3 +51,4 @@ Thumbs.db
 login_*.json
 login_*.txt
 login_*.py
+node_modules
